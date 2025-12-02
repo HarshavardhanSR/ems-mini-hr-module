@@ -1,73 +1,165 @@
-# Welcome to your Lovable project
+# 🧑‍💼 Employee Management System (Mini HR Module)
 
-## Project info
+A full-featured **MERN Stack Employee Management System** designed for HR teams to manage employee data effortlessly.  
+This mini HR module includes **CRUD operations, search, sorting, and pagination**, built as a 3-day project.
 
-**URL**: https://lovable.dev/projects/c2597efa-675a-4f47-a1c5-e91519db2e1b
+---
 
-## How can I edit this code?
+## 🌐 Live Demo  
+👉 **https://employflow-manager.vercel.app/**
 
-There are several ways of editing your application.
+---
+## 🚀 Tech Stack
 
-**Use Lovable**
+### Frontend (choose any)
+- Next.js  
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/c2597efa-675a-4f47-a1c5-e91519db2e1b) and start prompting.
+### Backend (choose any)
+- Node.js + Express.js  
+or  
+- Java Spring Boot  
 
-Changes made via Lovable will be committed automatically to this repo.
+### Database
+- MongoDB  
+or  
+- MySQL  
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🎯 Objective
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+To build a simple Employee Management System where HR can:
+- Add employees  
+- View all employees  
+- Edit details  
+- Delete employees  
+- Search employees  
+- Paginate records  
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 📌 Features
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### ✔️ Add Employee
+Form includes:
+- Name  
+- Email (unique)  
+- Phone (10 digits)  
+- Department (IT, HR, Finance, etc.)  
+- Salary  
 
-# Step 3: Install the necessary dependencies.
-npm i
+Validation includes:
+- Unique email  
+- Required fields  
+- Invalid inputs  
+- Numeric salary  
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+---
 
-**Edit a file directly in GitHub**
+### ✔️ View Employee List
+Table displays:
+- Name  
+- Email  
+- Phone  
+- Department  
+- Salary  
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+### ✔️ Edit Employee
+- Pre-filled form  
+- Validation  
+- Update employee details  
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+### ✔️ Delete Employee
+Confirmation popup:
+> “Are you sure you want to delete this employee?”
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### ✔️ Search Employees
+Search by:
+- Name  
+- Email  
+- Department  
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/c2597efa-675a-4f47-a1c5-e91519db2e1b) and click on Share -> Publish.
+### ✔️ Pagination
+- Display 10 employees per page  
+- Backend + frontend pagination support  
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## 🖥️ UI Pages
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+### **Dashboard**
+- Total employees  
+- Employee count by department  
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### **Employee List**
+- Clean table UI  
+- Search bar  
+- Sorting (optional)  
+- Pagination controls  
+- Row hover effects  
+- “No results found” message  
+
+### **Add / Edit Employee Form**
+- Easy-to-use form  
+- Real-time validation messages  
+- Save / Update / Cancel buttons  
+
+### **Responsive Design**
+Compatible with:
+- Desktop  
+- Tablets  
+- Mobile  
+
+---
+
+## 🛠️ Backend API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/employees` | List employees (search + pagination supported) |
+| GET | `/employees/:id` | Get single employee |
+| POST | `/employees` | Add new employee |
+| PUT | `/employees/:id` | Update employee |
+| DELETE | `/employees/:id` | Delete employee |
+
+---
+
+## 🗄️ Database Model
+
+| Field | Type | Description |
+|-------|------|-------------|
+| id | String / Number | Primary key |
+| name | String | Employee full name |
+| email | String | Unique email |
+| phone | String | 10-digit mobile number |
+| department | String | IT / HR / Finance etc. |
+| salary | Number | Salary amount |
+
+---
+
+## ⭐ Optional Bonus Features
+You may include:
+- Dark/Light mode  
+- Charts (employee per department)  
+- Department filter dropdown  
+- Basic JWT Authentication  
+- Docker setup  
+- Deployment on AWS  
+
+---
+
+# ▶️ How to Run the Project
+
+## 🔧 1. Backend Setup
+
+```bash
+cd backend
+npm install
